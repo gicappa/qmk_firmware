@@ -52,6 +52,8 @@
 #define _FIND LGUI(KC_F)
 #define _CMD_T LGUI(KC_T)
 #define _CMD_GRV LGUI(KC_GRV)
+#define _CMD_GRV LGUI(KC_GRV)
+#define _CMD_GRV LGUI(KC_GRV)
 
 // CMD+TAB and CMD+SHIFT+TAB definitions
 enum custom_keycodes { CMD_TAB = SAFE_RANGE, SCM_TAB, L_ONAN };
@@ -115,8 +117,8 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
         QK_GESC,  KC_1,     KC_2,     KC_3,     KC_4,     KC_5,                   KC_6,     KC_7,     KC_8,     KC_9,     KC_0,     KC_MINS,
         KC_TAB,   _L1_Q,    KC_W,     _E,       _R,       KC_T,                   KC_Y,     _U,       _I,       KC_O,     _L1_P,    KC_EQL,
         KC_CAPS,  _L4_A,    _S,       _D,       _F,       KC_G,                   KC_H,     _J,       _K,       _L,       KC_SCLN,  KC_QUOT,
-        L_NUMS,   _L2_Z,    KC_X,     KC_C,     KC_V,     KC_B,     KC_DEL,     KC_SPACE, KC_N,     KC_M,     KC_COMM,  KC_DOT,   _L2_SLA,  _L8_BSLS,
-                                                KC_SPACE, L_ONAN,   KC_DEL,     KC_SPACE, KC_BSPC,  L_ONAN),
+        L_NUMS,   _L2_Z,    KC_X,     KC_C,     KC_V,     KC_B,     KC_DEL,     KC_BSPC, KC_N,     KC_M,     KC_COMM,  KC_DOT,   _L2_SLA,  _L8_BSLS,
+                                                XXXXXXX, L_ONAN,   KC_DEL,     KC_BSPC, KC_SPACE,  XXXXXXX),
 
     /* Numbers layer [NUMS] active by holding ENTER
       ┌────────┬────────┬────────┬────────┬────────┬────────┐                          ┌────────┬────────┬────────┬────────┬────────┬────────┐
